@@ -6,7 +6,7 @@
 
 **DevSecOps Engineer · Python Developer · Chronic Automator**
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-2e4f3d?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ushna-akram/)
+[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-2e4f3d?style=flat-square)](https://www.linkedin.com/in/ushna-akram/)
 
 </div>
 
@@ -32,7 +32,7 @@ BSc Software Engineering, Lancaster University (UK) · AWS DevOps Engineer certi
 
 **📦 Containers & orchestration**
 
-![Docker](https://img.shields.io/badge/Docker-fbd56d?style=flat-square&logo=docker&logoColor=2e2827&labelColor=fbd56d) ![Kubernetes](https://img.shields.io/badge/Kubernetes-fbd56d?style=flat-square&logo=kubernetes&logoColor=2e2827&labelColor=fbd56d) ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-fbd56d?style=flat-square&labelColor=fbd56d) ![Azure AKS](https://img.shields.io/badge/Azure%20AKS-fbd56d?style=flat-square&labelColor=fbd56d) ![Google GKE](https://img.shields.io/badge/Google%20GKE-fbd56d?style=flat-square&labelColor=fbd56d)
+![Docker](https://img.shields.io/badge/Docker-fbd56d?style=flat-square&logo=docker&logoColor=2e2827) ![Kubernetes](https://img.shields.io/badge/Kubernetes-fbd56d?style=flat-square&logo=kubernetes&logoColor=2e2827) ![Amazon EKS](https://img.shields.io/badge/Amazon%20EKS-fbd56d?style=flat-square) ![Azure AKS](https://img.shields.io/badge/Azure%20AKS-fbd56d?style=flat-square) ![Google GKE](https://img.shields.io/badge/Google%20GKE-fbd56d?style=flat-square)
 
 **⚙️ CI/CD & version control**
 
@@ -44,7 +44,7 @@ BSc Software Engineering, Lancaster University (UK) · AWS DevOps Engineer certi
 
 **🛡️ Security & observability**
 
-![Wazuh](https://img.shields.io/badge/Wazuh-fbd56d?style=flat-square&labelColor=fbd56d) ![GuardDuty](https://img.shields.io/badge/GuardDuty-fbd56d?style=flat-square&labelColor=fbd56d) ![CloudWatch](https://img.shields.io/badge/CloudWatch-fbd56d?style=flat-square&labelColor=fbd56d) ![Datadog](https://img.shields.io/badge/Datadog-fbd56d?style=flat-square&logo=datadog&logoColor=2e2827&labelColor=fbd56d) ![Grafana](https://img.shields.io/badge/Grafana-fbd56d?style=flat-square&logo=grafana&logoColor=2e2827&labelColor=fbd56d) ![Prometheus](https://img.shields.io/badge/Prometheus-fbd56d?style=flat-square&logo=prometheus&logoColor=2e2827&labelColor=fbd56d) ![Splunk](https://img.shields.io/badge/Splunk-fbd56d?style=flat-square&logo=splunk&logoColor=2e2827&labelColor=fbd56d)
+![Wazuh](https://img.shields.io/badge/Wazuh-fbd56d?style=flat-square) ![GuardDuty](https://img.shields.io/badge/GuardDuty-fbd56d?style=flat-square) ![CloudWatch](https://img.shields.io/badge/CloudWatch-fbd56d?style=flat-square) ![Datadog](https://img.shields.io/badge/Datadog-fbd56d?style=flat-square&logo=datadog&logoColor=2e2827) ![Grafana](https://img.shields.io/badge/Grafana-fbd56d?style=flat-square&logo=grafana&logoColor=2e2827) ![Prometheus](https://img.shields.io/badge/Prometheus-fbd56d?style=flat-square&logo=prometheus&logoColor=2e2827) ![Splunk](https://img.shields.io/badge/Splunk-fbd56d?style=flat-square&logo=splunk&logoColor=2e2827)
 
 **🛠️ Everyday toolkit**
 
