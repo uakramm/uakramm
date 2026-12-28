@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="48" viewBox="0 0 340 48" role="img" aria-label="Let's connect on LinkedIn">
+  <rect x="1" y="1" width="338" height="46" rx="12" fill="#fbd56d" stroke="#2e2827" stroke-width="2"/>
+  <path transform="translate(22 12)" fill="#2e2827" d="M2 8h5v14H2zM4.500 1.500a2.700 2.700 0 1 1 0 5.400 2.700 2.700 0 0 1 0-5.400zM9.500 8h4.700v2c.8-1.400 2.400-2.400 4.300-2.400 3.900 0 5 2.500 5 6.100V22h-5v-7.300c0-1.800-.5-2.900-2-2.900-1.600 0-2.200 1.200-2.200 2.900V22H9.500z"/>
+  <text x="60" y="30" textLength="256" lengthAdjust="spacingAndGlyphs" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="17" font-weight="700" fill="#2e2827">Let's connect on LinkedIn</text>
+</svg>

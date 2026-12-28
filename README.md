@@ -6,7 +6,7 @@
 
 **DevSecOps Engineer · Python Developer · Chronic Automator**
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect_on_LinkedIn-2e4f3d?style=flat-square)](https://www.linkedin.com/in/ushna-akram/)
+<a href="https://www.linkedin.com/in/ushna-akram/"><img src="./images/linkedin-button.svg" alt="Let's connect on LinkedIn" height="48" /></a>
 
 </div>
 
